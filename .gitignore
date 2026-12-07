@@ -1,0 +1,16 @@
+# Created by the scripts
+data/
+workspace/
+models/
+reports/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
